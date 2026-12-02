@@ -3,6 +3,7 @@ import { Archivo } from "next/font/google";
 import { preload } from "react-dom";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { Footer } from "@/components/site/Footer";
+import { MeridianSupportChat } from "@/components/support/MeridianSupportChat";
 import { seoSite } from "@/data/seo/site";
 import { site } from "@/lib/site";
 import "./globals.css";
@@ -52,6 +53,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {children}
         </main>
         <Footer />
+        <MeridianSupportChat />
       </body>
     </html>
   );
